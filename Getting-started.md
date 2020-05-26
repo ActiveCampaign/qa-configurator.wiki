@@ -38,7 +38,7 @@ you would be loading staging1 environment files which would be:
 * /config/emails.yaml
 
 
-Accessing configuration files after being loaded
+### Accessing configuration files after being loaded
 
 Once files are loaded you can access them as following: 
 
