@@ -37,3 +37,9 @@ you would be loading staging1 environment files which would be:
 * /config/account.staging1.yaml 
 * /config/emails.yaml
 
+
+Accessing configuration files after being loaded
+
+Once files are loaded you can access them as following: 
+
+* App.config.account - this will retrieve all account yaml file configuration settings
