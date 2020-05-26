@@ -1,4 +1,14 @@
-Using the configurator library is simple. In order to load yaml configuration files from a folder, all you need to do is the following:
+Using the configurator library is simple. In order to load yaml configuration files from a folder, all you need to do is the following.
+
+Let's say that you have the following folder and files:
+
+```ruby
+/config/account.production.yaml
+/config/account.staging1.yaml
+/config/emails.yaml
+```
+
+To load configuration files for production, you would do the following:
 
 ```ruby
 require 'configurator'
@@ -7,4 +17,7 @@ App.config.files_path = '/config/'
 App.config.load_all!
 ```
 
-With the commands above, you will load all YAML files from '/config/' folder. 
+This command will load all YAML files from '/config/' folder which are related to production, in this case those would be:
+
+* /config/account.production.yaml 
+* /config/emails.yaml
