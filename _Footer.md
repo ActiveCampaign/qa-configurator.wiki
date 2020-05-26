@@ -1,0 +1,1 @@
+[Configurator Ruby Library](https://github.com/wildbit/configurator)
