@@ -3,6 +3,8 @@ Using the configurator library is simple. In order to load yaml configuration fi
 ```ruby
 require 'configurator'
 
-App.config.files_path = '/path/to/files'
+App.config.files_path = '/config/'
 App.config.load_all!
 ```
+
+With the commands above, you will load all YAML files from '/config/' folder. 
