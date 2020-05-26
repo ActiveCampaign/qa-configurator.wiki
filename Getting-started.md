@@ -4,4 +4,5 @@ Using the configurator library is simple. In order to load yaml configuration fi
 require 'configurator'
 
 App.config.files_path = '/path/to/files'
+App.config.load_all!
 ```
