@@ -21,3 +21,19 @@ This command will load all YAML files from '/config/' folder which are related t
 
 * /config/account.production.yaml 
 * /config/emails.yaml
+
+By default, environment is always production. If you setup your configurator like this:
+
+```ruby
+require 'configurator'
+
+App.config.files_path = '/config/'
+App.config.environment = 'staging1'
+App.config.load_all!
+```
+
+you would be loading staging1 environment files which would be:
+
+* /config/account.staging1.yaml 
+* /config/emails.yaml
+
