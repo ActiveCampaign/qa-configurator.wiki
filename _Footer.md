@@ -1,1 +1,1 @@
-[Configurator Ruby Library](https://github.com/wildbit/configurator)
+[Configurator Ruby Library](https://github.com/ActiveCampaign/configurator)
